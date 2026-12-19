@@ -5,6 +5,10 @@ If you have any issues with the script, feel free to fork, commit ect.
 
 To run, edit the script to change the ip address, ssh keyfile, port, ect.
 
+set the "out" variable to 1 to sync the local directory to the remote server and the "in" to 1 to sync the remote directory to the local machine.
+
+
+
 Then, to run:
 ```bash
 ./Sync.sh "/path/to/local/directory" "/path/to/remote/directory" 
